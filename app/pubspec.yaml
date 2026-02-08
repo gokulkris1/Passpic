@@ -1,0 +1,44 @@
+name: passpic
+description: Instant passport & visa-ready photos
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  
+  # UI
+  cupertino_icons: ^1.0.2
+  
+  # Camera & Image
+  image_picker: ^1.0.4
+  image: ^4.1.3
+  
+  # Network
+  http: ^1.1.0
+  dio: ^5.4.0
+  
+  # Payments
+  in_app_purchase: ^3.1.11
+  
+  # Storage
+  path_provider: ^2.1.1
+  permission_handler: ^11.0.1
+  
+  # Utils
+  uuid: ^4.2.1
+  share_plus: ^7.2.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
+  
+  assets:
+    - assets/images/
